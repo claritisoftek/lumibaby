@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>LumiBaby | Store Manager</title>
+    <link rel="icon" href="/logo.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/admin.css" />
+    <script type="module" src="/admin.js"></script>
+  </head>
+  <body>
+    <div class="bar">
+      <a href="/" target="_blank" class="logo"
+        ><img src="/logo.svg" alt="" /><span>LumiBaby</span
+        ><small>Store Manager</small></a
+      ><a href="/" class="link" target="_blank">View storefront</a>
+    </div>
+    <div class="layout">
+      <aside><div id="pages"></div></aside>
+      <main>
+        <div class="tools">
+          <div class="between">
+            <h1>Shop settings</h1>
+            <button id="previewDraft" class="link" disabled>Preview</button
+            ><button id="save" class="btn" disabled>Save changes</button>
+          </div>
+          <p role="status" id="status">Checking owner access…</p>
+        </div>
+        <div id="editor"></div>
+      </main>
+    </div>
+    <dialog id="previewWindow" aria-label="Storefront preview">
+      <div class="previewBar">
+        <strong>Draft preview</strong>
+        <div>
+          <button id="large" aria-pressed="true">Desktop</button
+          ><button id="small" aria-pressed="false">Phone</button>
+        </div>
+        <button id="leave" aria-label="Close preview">×</button>
+      </div>
+      <div class="frameArea"></div>
+    </dialog>
+  </body>
+</html>

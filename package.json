@@ -1,0 +1,20 @@
+{
+  "name": "lumibaby",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test scripts/tests.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "jsdom": "^31.3.0",
+    "three": "0.187.0"
+  },
+  "description": "Baby clothing storefront with an interactive 3D nursery, 35 products in PKR, checkout and a catalog editor.",
+  "license": "GPL-3.0-or-later",
+  "engines": {
+    "node": ">=24"
+  }
+}

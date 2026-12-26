@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#faf8f5" />
+    <title>LumiBaby | Baby Clothing & Everyday Essentials</title>
+    <meta
+      name="description"
+      content="Shop soft newborn clothes, baby outfits, cozy layers, shoes and everyday essentials at LumiBaby."
+    />
+    <link rel="icon" href="/logo.svg" />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/lora.woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/dm-sans.woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/presentation.css" />
+    <script type="module" src="/store.js"></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <div class="wrap">
+        <button id="message" data-do="shipping"></button
+        ><button id="promise" data-do="planet"></button>
+      </div>
+    </div>
+    <header class="wrap">
+      <button class="mobile" data-do="menu" aria-label="Menu"></button>
+      <a href="#home" class="logo" aria-label="LumiBaby home"></a>
+      <nav aria-label="Main">
+        <a href="#home">Home</a><a href="#shop/All">Shop</a
+        ><a href="#shop/New%20Arrivals">New Arrivals</a
+        ><button data-do="collections">Collections</button
+        ><button data-do="about">About</button>
+      </nav>
+      <div class="shortcuts">
+        <button
+          id="search"
+          aria-label="Search products"
+          data-do="search"
+        ></button>
+        <button aria-label="My orders" data-do="account"></button>
+        <button aria-label="Wishlist" data-do="wishlist"></button>
+        <button aria-label="Shopping bag" data-do="bag"></button>
+      </div>
+    </header>
+    <main id="home">
+      <section class="hero">
+        <img
+          class="campaign"
+          fetchpriority="high"
+          src="/art/baby.webp"
+          alt="Smiling baby wearing a cream knit romper with little bear ears"
+        />
+        <div class="hero-copy"></div>
+        <div class="seal" aria-hidden="true">
+          <span>Comfort<br />Today<br />Brighter<br />Tomorrow</span
+          ><svg
+            viewBox="0 0 40 28"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+          >
+            <path
+              d="M21 25C16 20 3 10 7 5C11 0 18 8 20 13C25 0 36 0 33 8Q30 17 21 25Z"
+            />
+          </svg>
+        </div>
+        <svg class="curve" viewBox="0 0 1400 24" preserveAspectRatio="none">
+          <path fill="#fffdfb" d="M0 9Q290 -3 615 10T1400 3V24H0Z" />
+        </svg>
+      </section>
+      <section id="categories" class="wrap">
+        <div class="section-head">
+          <h2>
+            Shop by Category
+            <svg class="scribble" viewBox="0 0 34 34" aria-hidden="true">
+              <path
+                d="M5 13q3-4 5-10M12 18l14-9M14 24q6 0 13 3"
+                fill="none"
+                stroke="#a96c4d"
+                stroke-width="2.6"
+                stroke-linecap="round"
+              />
+            </svg>
+          </h2>
+          <a class="more" href="#shop/All">View All</a>
+        </div>
+        <div class="categories"></div>
+      </section>
+      <section class="wrap shelf" id="new">
+        <div class="section-head">
+          <div>
+            <h2>Featured Favorites <span class="peach">♥</span></h2>
+            <p>Soft picks for everyday moments.</p>
+          </div>
+          <a class="more" href="#shop/Featured%20Favorites">View All</a>
+        </div>
+        <div class="grid"></div>
+      </section>
+      <div class="promos wrap"></div>
+      <section class="perks wrap" aria-label="Shopping benefits"></section>
+      <section class="wrap reviews" id="reviews">
+        <h2>Happy Parents, Happier Babies <span class="peach">♥</span></h2>
+        <div class="quotes"></div>
+      </section>
+    </main>
+    <main id="catalog" class="wrap" hidden></main>
+    <section class="newsletter">
+      <div class="wrap">
+        <div id="join">
+          <svg
+            viewBox="0 0 60 60"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.2"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M4 24L55 6 36 54 23 37 15 46 17 33 4 24ZM17 33L55 6 23 37"
+            />
+          </svg>
+          <div>
+            <h2>Join Our Little Circle</h2>
+            <p>
+              Get offers, new arrivals and tips for everyday dressing in your
+              inbox.
+            </p>
+          </div>
+        </div>
+        <form id="subscribe">
+          <input
+            name="email"
+            type="email"
+            placeholder="Your email address"
+            autocomplete="email"
+            aria-label="Email address"
+            required
+          /><button class="btn">Subscribe</button>
+        </form>
+      </div>
+    </section>
+    <footer>
+      <div class="wrap">
+        <div class="columns"></div>
+        <div class="copyright"></div>
+      </div>
+    </footer>
+    <dialog id="modal" aria-labelledby="dialog-title">
+      <button aria-label="Close" class="close" data-do="close"></button>
+      <div id="inner"></div>
+    </dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>
